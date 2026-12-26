@@ -493,6 +493,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const href = link.href || "";
 
+    if (href.startsWith("tel:")) {
+      gtag("event", "phone_click", {
+        link_url: href,
+      });
+    }
+
     if (href.includes("wa.me")) {
       gtag("event", "whatsapp_click", {
         link_url: href,
