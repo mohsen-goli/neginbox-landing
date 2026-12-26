@@ -413,8 +413,12 @@ img {
   transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.hero-frame:hover img,
-.hero-frame:hover video {
+.hero-frame video {
+  object-fit: contain;
+  background: #1a1816;
+}
+
+.hero-frame:hover img {
   transform: scale(1.03);
 }
 
