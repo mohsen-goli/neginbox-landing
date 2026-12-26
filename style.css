@@ -416,6 +416,8 @@ img {
 .hero-frame video {
   object-fit: contain;
   background: var(--surface-alt);
+  transform: translateY(-8px) scale(1.08);
+  transform-origin: center center;
 }
 
 .hero-frame:hover img {
