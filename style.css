@@ -248,7 +248,8 @@ img {
    HERO SECTION
    ========================================================================== */
 .hero-section {
-  padding-block: 4.5rem 5.5rem;
+  padding-top: 0.75rem;
+  padding-bottom: 5.5rem;
   position: relative;
 }
 
@@ -414,9 +415,10 @@ img {
 }
 
 .hero-frame video {
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center 40%;
   background: var(--surface-alt);
-  transform: translateY(-8px) scale(1.08);
+  transform: translateY(-12px) scale(1.16);
   transform-origin: center center;
 }
 
