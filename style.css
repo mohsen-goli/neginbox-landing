@@ -416,9 +416,9 @@ img {
 
 .hero-frame video {
   object-fit: cover;
-  object-position: center 40%;
+  object-position: center 50%;
   background: var(--surface-alt);
-  transform: translateY(-12px) scale(1.16);
+  transform: translateY(-6px) scale(1.02);
   transform-origin: center center;
 }
 
