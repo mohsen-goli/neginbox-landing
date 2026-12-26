@@ -415,11 +415,11 @@ img {
 }
 
 .hero-frame video {
-  object-fit: cover;
-  object-position: center 50%;
-  background: var(--surface-alt);
-  transform: translateY(-6px);
-  transform-origin: center center;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+  transform: none;
 }
 
 .hero-frame:hover img {
